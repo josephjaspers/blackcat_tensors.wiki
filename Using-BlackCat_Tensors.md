@@ -1,0 +1,1 @@
+BlackCat_Tensors is a header-only library. Using BCT simply requires adding the /include/ to your path and including BlackCat_Tensors.h.
